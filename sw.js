@@ -1,5 +1,5 @@
 // Garde la démo sur le téléphone pour qu'elle marche sans connexion.
-const CACHE = "potager-demo-v1";
+const CACHE = "potager-demo-v2";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
